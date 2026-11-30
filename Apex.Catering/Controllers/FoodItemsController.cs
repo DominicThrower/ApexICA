@@ -10,19 +10,12 @@ public class FoodItemsController : ControllerBase
 {
     private readonly CateringDbContext _context;
 
-    /// <summary>
-    /// 
-    /// </summary>
-    /// <param name="context"></param>
     public FoodItemsController(CateringDbContext context)
     {
         _context = context;
     }
 
-    /// <summary>
-    /// 
-    /// </summary>
-    /// <returns></returns>
+    //GET: FoodItems
     [HttpGet]
     public async Task<ActionResult<IEnumerable<FoodItem>>> GetFoodItems()
     {
@@ -30,12 +23,7 @@ public class FoodItemsController : ControllerBase
     }
 
 
-    /// <summary>
-    /// 
-    /// </summary>
-    /// <param name="id"></param>
-    /// <returns></returns>
-
+    ///GET: FoodItem IDs
     [HttpGet("{id:int}")]
     public async Task<ActionResult<FoodItem>> GetFoodItem(int id)
     {
@@ -48,11 +36,7 @@ public class FoodItemsController : ControllerBase
         return foodItem;
     }
 
-    /// <summary>
-    /// 
-    /// </summary>
-    /// <param name="foodItem"></param>
-    /// <returns></returns>
+    ///POST: FoodItems
     [HttpPost]
     public async Task<ActionResult<FoodItem>> CreateFoodItem(FoodItem foodItem)
     {
@@ -62,12 +46,7 @@ public class FoodItemsController : ControllerBase
         return CreatedAtAction(nameof(GetFoodItem), new { id = foodItem.FoodItemId }, foodItem);
     }
 
-    /// <summary>
-    /// 
-    /// </summary>
-    /// <param name="id"></param>
-    /// <param name="foodItem"></param>
-    /// <returns></returns>
+    ///PUT: FoodItem IDs
     [HttpPut("{id:int}")]
     public async Task<IActionResult> UpdateFoodItem(int id, FoodItem foodItem)
     {
@@ -89,11 +68,7 @@ public class FoodItemsController : ControllerBase
         return NoContent();
     }
 
-    /// <summary>
-    /// 
-    /// </summary>
-    /// <param name="id"></param>
-    /// <returns></returns>
+    //DELETE: FoodItem IDs
     [HttpDelete("{id:int}")]
     public async Task<IActionResult> DeleteFoodItem(int id)
     {
