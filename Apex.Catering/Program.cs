@@ -1,3 +1,4 @@
+using Apex.Catering.Data;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -5,6 +6,8 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 
 builder.Services.AddControllers();  // Register controllers with the framework
+// registers the Database with the Dependancy Injecttion framework so the controllers can use it
+builder.Services.AddScoped<CateringDbContext>();
 builder.Services.AddOpenApi();      // Register OpenAPI/Swagger services
 
 var app = builder.Build();
