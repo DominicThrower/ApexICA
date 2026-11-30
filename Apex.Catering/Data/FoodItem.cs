@@ -7,7 +7,7 @@ namespace Apex.Catering.Data
         [Key]
         public int FoodItemId { get; set; }
         [MaxLength(50)]
-        public String Description { get; set; }
+        public required String Description { get; set; }
         public float UnitPrice { get; set; }
 
         public IList<MenuFoodItem> MenuFoodItems { get; set; } = new List<MenuFoodItem>();

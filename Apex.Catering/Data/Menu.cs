@@ -9,7 +9,7 @@ namespace Apex.Catering.Data
 
         [Required]
         [MaxLength(50)]
-        public String MenuName { get; set; }
+        public required String MenuName { get; set; }
         public IList<FoodBooking> FoodBookings { get; set; } = new List<FoodBooking>();
         public IList<MenuFoodItem> MenuFoodItems { get; set; } = new List<MenuFoodItem>();
     }
