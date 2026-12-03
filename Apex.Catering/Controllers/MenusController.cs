@@ -1,13 +1,19 @@
+using System.Text.Json.Serialization;
 using Apex.Catering.Data;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
+
 namespace Apex.Catering.Controllers;
+
+
 
 [ApiController]
 [Route("api/[controller]")]
 public class MenusController : ControllerBase
 {
+
+    
     private readonly CateringDbContext _context;
 
     public MenusController(CateringDbContext context)
@@ -19,14 +25,20 @@ public class MenusController : ControllerBase
     [HttpGet]
     public async Task<ActionResult<IEnumerable<Menu>>> GetMenus()
     {
-        return await _context.Menus.ToListAsync();
+        return await _context.Menus
+            .Include(m => m.FoodBookings)
+            .Include(m => m.MenuFoodItems)
+            .ToListAsync();
     }
 
     //GET: Menu IDs
     [HttpGet("{id:int}")]
     public async Task<ActionResult<Menu>> GetMenu(int id)
     {
-        var menu = await _context.Menus.FindAsync(id);
+        var menu = await _context.Menus
+            .Include(m => m.FoodBookings)
+            .Include(m => m.MenuFoodItems)
+            .FirstOrDefaultAsync(m => m.MenuId == id);
         if (menu == null)
         {
             return NotFound();

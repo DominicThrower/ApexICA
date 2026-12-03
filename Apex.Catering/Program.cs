@@ -1,3 +1,4 @@
+using System.Text.Json.Serialization;
 using Apex.Catering.Data;
 using Microsoft.EntityFrameworkCore;
 
@@ -9,6 +10,11 @@ builder.Services.AddControllers();  // Register controllers with the framework
 // registers the Database with the Dependancy Injecttion framework so the controllers can use it
 builder.Services.AddScoped<CateringDbContext>();
 builder.Services.AddOpenApi();      // Register OpenAPI/Swagger services
+
+builder.Services.ConfigureHttpJsonOptions(options =>
+{
+    options.SerializerOptions.NumberHandling = JsonNumberHandling.Strict;
+});
 
 var app = builder.Build();
 
