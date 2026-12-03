@@ -49,6 +49,32 @@ namespace Apex.Catering.Data
                 new FoodItem { FoodItemId = 19, Description = "Chicken Nuggets", UnitPrice = 4.49f },
                 new FoodItem { FoodItemId = 20, Description = "Fish Fillets", UnitPrice = 5.49f }
             );
+
+            modelBuilder.Entity<Menu>().HasData(
+                new Menu { MenuId = 1, MenuName = "Classic Lunch" },
+                new Menu { MenuId = 2, MenuName = "Vegetarian Lunch" },
+                new Menu { MenuId = 3, MenuName = "Family Feast" }
+            );
+
+            modelBuilder.Entity<MenuFoodItem>().HasData(
+                new MenuFoodItem { MenuId = 1, FoodItemId = 1 },
+                new MenuFoodItem { MenuId = 1, FoodItemId = 12 },
+                new MenuFoodItem { MenuId = 1, FoodItemId = 17 },
+                new MenuFoodItem { MenuId = 2, FoodItemId = 2 },
+                new MenuFoodItem { MenuId = 2, FoodItemId = 3 },
+                new MenuFoodItem { MenuId = 2, FoodItemId = 8 },
+                new MenuFoodItem { MenuId = 3, FoodItemId = 11 },
+                new MenuFoodItem { MenuId = 3, FoodItemId = 12 },
+                new MenuFoodItem { MenuId = 3, FoodItemId = 18 },
+                new MenuFoodItem { MenuId = 3, FoodItemId = 19 }
+            );
+
+            modelBuilder.Entity<FoodBooking>().HasData(
+                new FoodBooking { FoodBookingId = 1, ClientReferenceId = 1001, NumberOfGuests = 2, MenuId = 1 },
+                new FoodBooking { FoodBookingId = 2, ClientReferenceId = 1002, NumberOfGuests = 4, MenuId = 2 },
+                new FoodBooking { FoodBookingId = 3, ClientReferenceId = 1003, NumberOfGuests = 6, MenuId = 3 },
+                new FoodBooking { FoodBookingId = 4, ClientReferenceId = 1004, NumberOfGuests = 3, MenuId = 1 }
+            );
         }
 
         public CateringDbContext()

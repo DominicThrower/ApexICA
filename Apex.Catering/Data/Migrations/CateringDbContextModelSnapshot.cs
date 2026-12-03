@@ -36,6 +36,36 @@ namespace Apex.Catering.Data.Migrations
                     b.HasIndex("MenuId");
 
                     b.ToTable("FoodBookings");
+
+                    b.HasData(
+                        new
+                        {
+                            FoodBookingId = 1,
+                            ClientReferenceId = 1001,
+                            MenuId = 1,
+                            NumberOfGuests = 2
+                        },
+                        new
+                        {
+                            FoodBookingId = 2,
+                            ClientReferenceId = 1002,
+                            MenuId = 2,
+                            NumberOfGuests = 4
+                        },
+                        new
+                        {
+                            FoodBookingId = 3,
+                            ClientReferenceId = 1003,
+                            MenuId = 3,
+                            NumberOfGuests = 6
+                        },
+                        new
+                        {
+                            FoodBookingId = 4,
+                            ClientReferenceId = 1004,
+                            MenuId = 1,
+                            NumberOfGuests = 3
+                        });
                 });
 
             modelBuilder.Entity("Apex.Catering.Data.FoodItem", b =>
@@ -193,6 +223,23 @@ namespace Apex.Catering.Data.Migrations
                     b.HasKey("MenuId");
 
                     b.ToTable("Menus");
+
+                    b.HasData(
+                        new
+                        {
+                            MenuId = 1,
+                            MenuName = "Classic Lunch"
+                        },
+                        new
+                        {
+                            MenuId = 2,
+                            MenuName = "Vegetarian Lunch"
+                        },
+                        new
+                        {
+                            MenuId = 3,
+                            MenuName = "Family Feast"
+                        });
                 });
 
             modelBuilder.Entity("Apex.Catering.Data.MenuFoodItem", b =>
@@ -208,6 +255,58 @@ namespace Apex.Catering.Data.Migrations
                     b.HasIndex("FoodItemId");
 
                     b.ToTable("MenuFoodItems");
+
+                    b.HasData(
+                        new
+                        {
+                            MenuId = 1,
+                            FoodItemId = 1
+                        },
+                        new
+                        {
+                            MenuId = 1,
+                            FoodItemId = 12
+                        },
+                        new
+                        {
+                            MenuId = 1,
+                            FoodItemId = 17
+                        },
+                        new
+                        {
+                            MenuId = 2,
+                            FoodItemId = 2
+                        },
+                        new
+                        {
+                            MenuId = 2,
+                            FoodItemId = 3
+                        },
+                        new
+                        {
+                            MenuId = 2,
+                            FoodItemId = 8
+                        },
+                        new
+                        {
+                            MenuId = 3,
+                            FoodItemId = 11
+                        },
+                        new
+                        {
+                            MenuId = 3,
+                            FoodItemId = 12
+                        },
+                        new
+                        {
+                            MenuId = 3,
+                            FoodItemId = 18
+                        },
+                        new
+                        {
+                            MenuId = 3,
+                            FoodItemId = 19
+                        });
                 });
 
             modelBuilder.Entity("Apex.Catering.Data.FoodBooking", b =>
