@@ -40,6 +40,21 @@ namespace Apex.Events.Data
                 .HasOne(booking => booking.Event)
                 .WithMany(eventItem => eventItem.GuestBookings)
                 .HasForeignKey(booking => booking.EventId);
+
+            //Add Test Data
+            base.OnModelCreating(modelBuilder);
+            modelBuilder.Entity<Event>().HasData(
+                new Event { EventId = 1, Title = "Annual Gala", Date = new DateTime(2026, 11, 15) },
+                new Event { EventId = 2, Title = "Charity Auction", Date = new DateTime(2026, 12, 5) },
+                new Event { EventId = 3, Title = "Corporate Retreat", Date = new DateTime(2027, 1, 20) },
+                new Event { EventId = 4, Title = "Product Launch", Date = new DateTime(2027, 2, 10) },
+                new Event { EventId = 5, Title = "Wedding Reception", Date = new DateTime(2027, 3, 25) },
+                new Event { EventId = 6, Title = "Birthday Party", Date = new DateTime(2027, 4, 15) },
+                new Event { EventId = 7, Title = "Music Festival", Date = new DateTime(2027, 5, 30) },
+                new Event { EventId = 8, Title = "Art Exhibition", Date = new DateTime(2027, 6, 20) },
+                new Event { EventId = 9, Title = "Film Premiere", Date = new DateTime(2027, 7, 10) },
+                new Event { EventId = 10, Title = "Fashion Show", Date = new DateTime(2027, 8, 5) }
+            );
         }
     }
 }
