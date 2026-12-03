@@ -83,23 +83,24 @@ namespace Apex.Events.Data
             );
 
             modelBuilder.Entity<Staffing>().HasData(
-                new Staffing { StaffId = 1, EventId = 1 },
-                new Staffing { StaffId = 2, EventId = 1 },
-                new Staffing { StaffId = 3, EventId = 1 },
-                new Staffing { StaffId = 1, EventId = 2 },
-                new Staffing { StaffId = 4, EventId = 2 },
-                new Staffing { StaffId = 5, EventId = 2 },
-                new Staffing { StaffId = 3, EventId = 3 },
-                new Staffing { StaffId = 7, EventId = 3 },
-                new Staffing { StaffId = 6, EventId = 3 },
-                new Staffing { StaffId = 2, EventId = 4 },
-                new Staffing { StaffId = 5, EventId = 4 },
-                new Staffing { StaffId = 8, EventId = 4 },
-                new Staffing { StaffId = 9, EventId = 4 },
-                new Staffing { StaffId = 10, EventId = 5 },
-                new Staffing { StaffId = 1, EventId = 5 },
-                new Staffing { StaffId = 3, EventId = 5 },
-                new Staffing { StaffId = 4, EventId = 5 }
+                new Staffing { StaffingId = 1, AssignedRole = "Event Manager", StaffId = 1, EventId = 1 },
+                new Staffing { StaffingId = 2, AssignedRole = "Security", StaffId = 2, EventId = 1 },
+                new Staffing { StaffingId = 3, AssignedRole = "Photographer", StaffId = 3, EventId = 1 },
+                new Staffing { StaffingId = 4, AssignedRole = "Event Manager", StaffId = 1, EventId = 2 },
+                new Staffing { StaffingId = 5, AssignedRole = "Security", StaffId = 4, EventId = 2 },
+                new Staffing { StaffingId = 6, AssignedRole = "Event Coordinator", StaffId = 5, EventId = 2 },
+                new Staffing { StaffingId = 7, AssignedRole = "Photographer", StaffId = 3, EventId = 3 },
+                new Staffing { StaffingId = 8, AssignedRole = "Security", StaffId = 7, EventId = 3 },
+                new Staffing { StaffingId = 9, AssignedRole = "Event Manager", StaffId = 6, EventId = 3 },
+                new Staffing { StaffingId = 10, AssignedRole = "Security", StaffId = 2, EventId = 4 },
+                new Staffing { StaffingId = 11, AssignedRole = "Event Coordinator", StaffId = 5, EventId = 4 },
+                new Staffing { StaffingId = 12, AssignedRole = "Photographer", StaffId = 8, EventId = 4 },
+                new Staffing { StaffingId = 13, AssignedRole = "Event Manager", StaffId = 9, EventId = 4 },
+                new Staffing { StaffingId = 14, AssignedRole = "Security", StaffId = 10, EventId = 5 },
+                new Staffing { StaffingId = 15, AssignedRole = "Event Manager", StaffId = 1, EventId = 5 },
+                new Staffing { StaffingId = 16, AssignedRole = "Photographer", StaffId = 3, EventId = 5 },
+                new Staffing { StaffingId = 17, AssignedRole = "Event Coordinator", StaffId = 4, EventId = 5 },
+                new Staffing { StaffingId = 18, AssignedRole = "Security", StaffId = 7, EventId = 5 }
             );
         }
     }

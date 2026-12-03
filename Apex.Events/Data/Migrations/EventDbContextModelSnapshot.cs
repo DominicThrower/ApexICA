@@ -33,6 +33,38 @@ namespace Apex.Events.Data.Migrations
                     b.HasKey("EventId");
 
                     b.ToTable("Events");
+
+                    b.HasData(
+                        new
+                        {
+                            EventId = 1,
+                            Date = new DateTime(2026, 11, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Title = "Annual Gala"
+                        },
+                        new
+                        {
+                            EventId = 2,
+                            Date = new DateTime(2026, 12, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Title = "Charity Auction"
+                        },
+                        new
+                        {
+                            EventId = 3,
+                            Date = new DateTime(2027, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Title = "Corporate Retreat"
+                        },
+                        new
+                        {
+                            EventId = 4,
+                            Date = new DateTime(2027, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Title = "Product Launch"
+                        },
+                        new
+                        {
+                            EventId = 5,
+                            Date = new DateTime(2027, 3, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Title = "Wedding Reception"
+                        });
                 });
 
             modelBuilder.Entity("Apex.Events.Data.Guest", b =>
@@ -48,6 +80,83 @@ namespace Apex.Events.Data.Migrations
                     b.HasKey("GuestId");
 
                     b.ToTable("Guests");
+
+                    b.HasData(
+                        new
+                        {
+                            GuestId = 1,
+                            Name = "Alice Johnson"
+                        },
+                        new
+                        {
+                            GuestId = 2,
+                            Name = "Bob Smith"
+                        },
+                        new
+                        {
+                            GuestId = 3,
+                            Name = "Charlie Brown"
+                        },
+                        new
+                        {
+                            GuestId = 4,
+                            Name = "Diana Wilson"
+                        },
+                        new
+                        {
+                            GuestId = 5,
+                            Name = "Eve Davis"
+                        },
+                        new
+                        {
+                            GuestId = 6,
+                            Name = "Frank Miller"
+                        },
+                        new
+                        {
+                            GuestId = 7,
+                            Name = "Grace Lee"
+                        },
+                        new
+                        {
+                            GuestId = 8,
+                            Name = "Henry Clark"
+                        },
+                        new
+                        {
+                            GuestId = 9,
+                            Name = "Isabella Lewis"
+                        },
+                        new
+                        {
+                            GuestId = 10,
+                            Name = "Jack Walker"
+                        },
+                        new
+                        {
+                            GuestId = 11,
+                            Name = "Karen Hall"
+                        },
+                        new
+                        {
+                            GuestId = 12,
+                            Name = "Liam Allen"
+                        },
+                        new
+                        {
+                            GuestId = 13,
+                            Name = "Mia Young"
+                        },
+                        new
+                        {
+                            GuestId = 14,
+                            Name = "Noah King"
+                        },
+                        new
+                        {
+                            GuestId = 15,
+                            Name = "Olivia Scott"
+                        });
                 });
 
             modelBuilder.Entity("Apex.Events.Data.GuestBooking", b =>
@@ -85,6 +194,68 @@ namespace Apex.Events.Data.Migrations
                     b.HasKey("StaffId");
 
                     b.ToTable("Staff");
+
+                    b.HasData(
+                        new
+                        {
+                            StaffId = 1,
+                            FullName = "John Doe",
+                            Role = "Event Manager"
+                        },
+                        new
+                        {
+                            StaffId = 2,
+                            FullName = "Jane Smith",
+                            Role = "Lead Chef"
+                        },
+                        new
+                        {
+                            StaffId = 3,
+                            FullName = "Michael Johnson",
+                            Role = "Waiter"
+                        },
+                        new
+                        {
+                            StaffId = 4,
+                            FullName = "Emily Davis",
+                            Role = "Waiter"
+                        },
+                        new
+                        {
+                            StaffId = 5,
+                            FullName = "David Wilson",
+                            Role = "Chef"
+                        },
+                        new
+                        {
+                            StaffId = 6,
+                            FullName = "Sarah Brown",
+                            Role = "Bartender"
+                        },
+                        new
+                        {
+                            StaffId = 7,
+                            FullName = "James Taylor",
+                            Role = "Security"
+                        },
+                        new
+                        {
+                            StaffId = 8,
+                            FullName = "Olivia Martinez",
+                            Role = "Photographer"
+                        },
+                        new
+                        {
+                            StaffId = 9,
+                            FullName = "William Anderson",
+                            Role = "DJ"
+                        },
+                        new
+                        {
+                            StaffId = 10,
+                            FullName = "Sophia Thomas",
+                            Role = "Event Coordinator"
+                        });
                 });
 
             modelBuilder.Entity("Apex.Events.Data.Staffing", b =>
@@ -110,6 +281,134 @@ namespace Apex.Events.Data.Migrations
                     b.HasIndex("StaffId");
 
                     b.ToTable("Staffings");
+
+                    b.HasData(
+                        new
+                        {
+                            StaffingId = 1,
+                            AssignedRole = "Event Manager",
+                            EventId = 1,
+                            StaffId = 1
+                        },
+                        new
+                        {
+                            StaffingId = 2,
+                            AssignedRole = "Security",
+                            EventId = 1,
+                            StaffId = 2
+                        },
+                        new
+                        {
+                            StaffingId = 3,
+                            AssignedRole = "Photographer",
+                            EventId = 1,
+                            StaffId = 3
+                        },
+                        new
+                        {
+                            StaffingId = 4,
+                            AssignedRole = "Event Manager",
+                            EventId = 2,
+                            StaffId = 1
+                        },
+                        new
+                        {
+                            StaffingId = 5,
+                            AssignedRole = "Security",
+                            EventId = 2,
+                            StaffId = 4
+                        },
+                        new
+                        {
+                            StaffingId = 6,
+                            AssignedRole = "Event Coordinator",
+                            EventId = 2,
+                            StaffId = 5
+                        },
+                        new
+                        {
+                            StaffingId = 7,
+                            AssignedRole = "Photographer",
+                            EventId = 3,
+                            StaffId = 3
+                        },
+                        new
+                        {
+                            StaffingId = 8,
+                            AssignedRole = "Security",
+                            EventId = 3,
+                            StaffId = 7
+                        },
+                        new
+                        {
+                            StaffingId = 9,
+                            AssignedRole = "Event Manager",
+                            EventId = 3,
+                            StaffId = 6
+                        },
+                        new
+                        {
+                            StaffingId = 10,
+                            AssignedRole = "Security",
+                            EventId = 4,
+                            StaffId = 2
+                        },
+                        new
+                        {
+                            StaffingId = 11,
+                            AssignedRole = "Event Coordinator",
+                            EventId = 4,
+                            StaffId = 5
+                        },
+                        new
+                        {
+                            StaffingId = 12,
+                            AssignedRole = "Photographer",
+                            EventId = 4,
+                            StaffId = 8
+                        },
+                        new
+                        {
+                            StaffingId = 13,
+                            AssignedRole = "Event Manager",
+                            EventId = 4,
+                            StaffId = 9
+                        },
+                        new
+                        {
+                            StaffingId = 14,
+                            AssignedRole = "Security",
+                            EventId = 5,
+                            StaffId = 10
+                        },
+                        new
+                        {
+                            StaffingId = 15,
+                            AssignedRole = "Event Manager",
+                            EventId = 5,
+                            StaffId = 1
+                        },
+                        new
+                        {
+                            StaffingId = 16,
+                            AssignedRole = "Photographer",
+                            EventId = 5,
+                            StaffId = 3
+                        },
+                        new
+                        {
+                            StaffingId = 17,
+                            AssignedRole = "Event Coordinator",
+                            EventId = 5,
+                            StaffId = 4
+                        },
+                        new
+                        {
+                            StaffingId = 18,
+                            AssignedRole = "Security",
+                            EventId = 5,
+                            StaffId = 7
+                        });
                 });
 
             modelBuilder.Entity("Apex.Events.Data.GuestBooking", b =>
