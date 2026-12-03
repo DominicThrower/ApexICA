@@ -55,6 +55,128 @@ namespace Apex.Catering.Data.Migrations
                     b.HasKey("FoodItemId");
 
                     b.ToTable("FoodItems");
+
+                    b.HasData(
+                        new
+                        {
+                            FoodItemId = 1,
+                            Description = "Chicken Sandwich",
+                            UnitPrice = 5.99f
+                        },
+                        new
+                        {
+                            FoodItemId = 2,
+                            Description = "Veggie Wrap",
+                            UnitPrice = 4.99f
+                        },
+                        new
+                        {
+                            FoodItemId = 3,
+                            Description = "Caesar Salad",
+                            UnitPrice = 6.49f
+                        },
+                        new
+                        {
+                            FoodItemId = 4,
+                            Description = "BLT Sandwich",
+                            UnitPrice = 5.49f
+                        },
+                        new
+                        {
+                            FoodItemId = 5,
+                            Description = "Tuna Salad",
+                            UnitPrice = 6.99f
+                        },
+                        new
+                        {
+                            FoodItemId = 6,
+                            Description = "Grilled Chicken Salad",
+                            UnitPrice = 7.99f
+                        },
+                        new
+                        {
+                            FoodItemId = 7,
+                            Description = "Turkey Club Sandwich",
+                            UnitPrice = 6.49f
+                        },
+                        new
+                        {
+                            FoodItemId = 8,
+                            Description = "Veggie Burger",
+                            UnitPrice = 5.99f
+                        },
+                        new
+                        {
+                            FoodItemId = 9,
+                            Description = "Fish Tacos",
+                            UnitPrice = 6.99f
+                        },
+                        new
+                        {
+                            FoodItemId = 10,
+                            Description = "Beef Tacos",
+                            UnitPrice = 7.49f
+                        },
+                        new
+                        {
+                            FoodItemId = 11,
+                            Description = "Chicken Wings",
+                            UnitPrice = 5.99f
+                        },
+                        new
+                        {
+                            FoodItemId = 12,
+                            Description = "French Fries",
+                            UnitPrice = 2.99f
+                        },
+                        new
+                        {
+                            FoodItemId = 13,
+                            Description = "Onion Rings",
+                            UnitPrice = 3.49f
+                        },
+                        new
+                        {
+                            FoodItemId = 14,
+                            Description = "Caesar Dressing",
+                            UnitPrice = 1.99f
+                        },
+                        new
+                        {
+                            FoodItemId = 15,
+                            Description = "Ranch Dressing",
+                            UnitPrice = 1.99f
+                        },
+                        new
+                        {
+                            FoodItemId = 16,
+                            Description = "Blue Cheese Dressing",
+                            UnitPrice = 1.99f
+                        },
+                        new
+                        {
+                            FoodItemId = 17,
+                            Description = "Garlic Bread",
+                            UnitPrice = 2.49f
+                        },
+                        new
+                        {
+                            FoodItemId = 18,
+                            Description = "Mozzarella Sticks",
+                            UnitPrice = 3.49f
+                        },
+                        new
+                        {
+                            FoodItemId = 19,
+                            Description = "Chicken Nuggets",
+                            UnitPrice = 4.49f
+                        },
+                        new
+                        {
+                            FoodItemId = 20,
+                            Description = "Fish Fillets",
+                            UnitPrice = 5.49f
+                        });
                 });
 
             modelBuilder.Entity("Apex.Catering.Data.Menu", b =>
